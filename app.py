@@ -257,9 +257,9 @@ with tab_contexto:
         cols_gal = st.columns(7)
         for idx, (nombre, foto) in enumerate(sorted(autores_diario.items())):
             with cols_gal[idx % 6]:
-            with st.container(border=True, key=f"col_card_{idx}"):
-                st.image(foto, use_container_width=True)
-                st.markdown(f"**{nombre}**")
+                with st.container(border=True, key=f"col_card_{idx}"):
+                    st.image(foto, use_container_width=True)
+                    st.markdown(f"**{nombre}**")
     else:
         st.caption("Elige un diario en el menú superior para desplegar las fotografías de todos sus columnistas.")
             
