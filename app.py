@@ -71,14 +71,26 @@ st.markdown("""
         font-size: 0.95rem;
     }
     .st-key-card_peru21 {
-        background-color: #E3F2FD;
-        border: 1.5px solid #005596;
+        background-color: #005A9C;
+        border: 2px solid #003F6E;
         border-radius: 12px;
     }
+    .st-key-card_peru21 p,
+    .st-key-card_peru21 li,
+    .st-key-card_peru21 strong,
+    .st-key-card_peru21 [data-testid="stCaptionContainer"] {
+        color: #FFFFFF !important;
+    }
     .st-key-card_larepublica {
-        background-color: #FFEBEE;
-        border: 1.5px solid #C8102E;
+        background-color: #C8102E;
+        border: 2px solid #8F0B20;
         border-radius: 12px;
+    }
+    .st-key-card_larepublica p,
+    .st-key-card_larepublica li,
+    .st-key-card_larepublica strong,
+    .st-key-card_larepublica [data-testid="stCaptionContainer"] {
+        color: #FFFFFF !important;
     }
     </style>
 """, unsafe_allow_html=True)
