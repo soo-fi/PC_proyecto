@@ -18,9 +18,12 @@ st.markdown("""
         font-family: 'Libre Baskerville', monospace !important;
     }
     .st-key-card_keiko {
-        background-color: #FFE8D6;
-        border: 1.5px solid #F77F00;
+        background-color: #E85D04;
         border-radius: 12px;
+    }
+    .st-key-card_keiko [data-testid="stMetricLabel"],
+    .st-key-card_keiko [data-testid="stMetricValue"] {
+        color: white !important;
     }
     .st-key-card_sanchez {
         background-color: #2E7D32;
