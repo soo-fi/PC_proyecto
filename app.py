@@ -61,9 +61,9 @@ st.markdown("""
         margin-bottom: 0.2rem;
     }
     .sub-title {
-        font-size: 1.5rem;
+        font-size: 1.8rem;
         color: #475569;
-        margin-bottom: 1.5rem;
+        margin-bottom: 1.8rem;
     }
     .interpretacion-box {
         background-color: #F8FAFC;
@@ -73,7 +73,7 @@ st.markdown("""
         margin-top: 0.8rem;
         margin-bottom: 1.5rem;
         color: #1E293B;
-        font-size: 1.0rem;
+        font-size: 0.95rem;
     }
     div[class*="st-key-col_card_"] [data-testid="stImage"] img {
         height: 120px !important;
