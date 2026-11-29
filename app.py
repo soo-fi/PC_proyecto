@@ -70,10 +70,10 @@ st.markdown("""
         border-left: 4px solid #334155;
         padding: 1rem 1.2rem;
         border-radius: 6px;
-        margin-top: 1.0rem;
+        margin-top: 1.5rem;
         margin-bottom: 1.5rem;
         color: #1E293B;
-        font-size: 1.0rem;
+        font-size: 1.5rem;
     }
     div[class*="st-key-col_card_"] [data-testid="stImage"] img {
         height: 120px !important;
