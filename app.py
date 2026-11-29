@@ -70,6 +70,13 @@ st.markdown("""
         color: #1E293B;
         font-size: 0.95rem;
     }
+    div[class*="st-key-col_card_"] [data-testid="stImage"] img {
+        height: 120px !important;
+        width: 100% !important;
+        object-fit: cover !important;
+        object-position: top center !important;
+        border-radius: 8px;
+    }
     </style>
 """, unsafe_allow_html=True)
 
@@ -249,17 +256,9 @@ with tab_contexto:
         # Mostrar fotos en cuadrícula de 7 columnas
         cols_gal = st.columns(7)
         for idx, (nombre, foto) in enumerate(sorted(autores_diario.items())):
-            with st.container(border=True):
-                st.markdown(f"""
-                    <img src="{foto}" style="
-                        width: 120%;!important
-                        height: 100px;!important
-                        object-fit: cover;!important
-                        object-position: top center;!important
-                        border-radius: 8px;
-                        margin-bottom: 8px;
-                    ">
-                """, unsafe_allow_html=True)
+            with cols_gal[idx % 6]:
+            with st.container(border=True, key=f"col_card_{idx}"):
+                st.image(foto, use_container_width=True)
                 st.markdown(f"**{nombre}**")
     else:
         st.caption("Elige un diario en el menú superior para desplegar las fotografías de todos sus columnistas.")
