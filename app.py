@@ -561,4 +561,4 @@ with tab_metodologia:
                 <li>A través de las columnas de opinión se identificó que ni Perú21 ni La República actúan neutralmente, sino que sutilmente, en caso de La República, va moldenado el voto de los ciudadanos, o explícitamente llama a votar por un candidato, en el caso de Perú21.
             </ul>
         </div>
-        """, unsafe_allow_html=True)
+        "", unsafe_allow_html=True)
