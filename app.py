@@ -541,12 +541,12 @@ with tab_metodologia:
         st.subheader("Flujo de procesamiento (Python)")
         st.markdown(""
         <divclass="interpretacion-box" style="text-align: justify;">
-        <ul>
-        <li><b>Corpus:</b> Artículos de opinión extraídos de Perú21  y La República.
-        <li><b>Depuración y Segmentación:</b> Limpieza de texto, eliminación de stopwords y extracción de oraciones por candidato.
-        <li><b>Modelado de Sentimientos:</b> Clasificación mediante <code>pysentimiento</code> (<code>POS</code>, <code>NEG</code>, <code>NEU</code>).
-        <li><b>Visualización:</b> Nubes de palabras, gráficos de proporción y cartografía electoral.
-        </ul>
+            <ul>
+                <li><b>Corpus:</b> Artículos de opinión extraídos de Perú21  y La República.
+                <li><b>Depuración y Segmentación:</b> Limpieza de texto, eliminación de stopwords y extracción de oraciones por candidato.
+                <li><b>Modelado de Sentimientos:</b> Clasificación mediante <code>pysentimiento</code> (<code>POS</code>, <code>NEG</code>, <code>NEU</code>).
+                <li><b>Visualización:</b> Nubes de palabras, gráficos de proporción y cartografía electoral.
+            </ul>
         </div>
         "", unsafe_allow_html=True)
     with col_met2:
