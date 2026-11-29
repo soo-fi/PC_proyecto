@@ -117,23 +117,32 @@ with col_corpus:
         #with c_info_s:
             #st.metric(label="Roberto Sánchez", value="49,641%", delta="Votos-Segunda vuelta")
 with col_sanchez:
-    st.markdown("""
-        <div style="
-            background-color: #2E7D32; 
-            color: white; 
-            padding: 15px; 
-            border-radius: 10px;
-        ">
-            <p style="margin: 0; font-size: 14px; opacity: 0.9;">Roberto Sánchez</p>
-            <h2 style="margin: 5px 0; font-size: 32px; color: white;">49,641%</h2>
-            <span style="
-                background-color: rgba(255, 255, 255, 0.2); 
-                padding: 3px 8px; 
-                border-radius: 12px; 
-                font-size: 12px;
-            ">↑ Votos - Segunda vuelta</span>
-        </div>
-    """, unsafe_allow_html=True)
+    with st.container(border=True):
+        c_foto_s, c_info_s = st.columns([1, 1.3])
+        
+        with c_foto_s:
+            st.image("assets/foto_sanchez.png", use_container_width=True)
+            
+        with c_info_s:
+            st.markdown("""
+                <div style="
+                    background-color: #2E7D32; 
+                    color: white; 
+                    padding: 12px; 
+                    border-radius: 10px;
+                    box-sizing: border-box;
+                ">
+                    <p style="margin: 0; font-size: 14px; opacity: 0.9;">Roberto Sánchez</p>
+                    <h2 style="margin: 5px 0; font-size: 28px; color: white;">49,641%</h2>
+                    <span style="
+                        background-color: rgba(255, 255, 255, 0.2); 
+                        padding: 3px 8px; 
+                        border-radius: 12px; 
+                        font-size: 11px;
+                        display: inline-block;
+                    ">↑ Votos - Segunda vuelta</span>
+                </div>
+            """, unsafe_allow_html=True)
 
 st.divider()
 # =============================================================================
