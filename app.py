@@ -17,6 +17,16 @@ st.markdown("""
     html, body, [class*="css"], h1, h2, h3, p, div, span {
         font-family: 'Libre Baskerville', monospace !important;
     }
+    .st-key-card_keiko {
+        background-color: #FFE8D6;
+        border: 1.5px solid #F77F00;
+        border-radius: 12px;
+    }
+    .st-key-card_sanchez {
+        background-color: #D8F3DC;
+        border: 1.5px solid #2D6A4F;
+        border-radius: 12px;
+    }
     </style>
 """, unsafe_allow_html=True)
 
@@ -83,11 +93,11 @@ st.markdown('<p class="sub-title">Análisis computacional de los artículos de o
 col_keiko, col_corpus, col_sanchez = st.columns([1.2, 1.4, 1.2])
 
 # --- BLOQUE IZQUIERDO: KEIKO FUJIMORI ---
-with col_keiko:
-    with st.container(border=True):
+with col_keiko:  
+    with st.container(border=True, key="card_keiko"):
         c_foto_k, c_info_k = st.columns([1, 1.3])
         with c_foto_k:
-            st.image("assets/foto_keiko.png", use_container_width=True)  # <--- FOTO DE KEIKO
+            st.image("assets/foto_keiko.png", use_container_width=True)
         with c_info_k:
             st.metric(label="Keiko Fujimori", value="50,135%", delta="Votos-Segunda vuelta")
 
