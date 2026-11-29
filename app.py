@@ -73,7 +73,7 @@ st.markdown("""
         margin-top: 0.8rem;
         margin-bottom: 1.5rem;
         color: #1E293B;
-        font-size: 0.95rem;
+        font-size: 1.0rem;
     }
     div[class*="st-key-col_card_"] [data-testid="stImage"] img {
         height: 120px !important;
