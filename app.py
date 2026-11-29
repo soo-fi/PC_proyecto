@@ -249,7 +249,7 @@ with tab_contexto:
         # Mostrar fotos en cuadrícula de 5 columnas
         cols_gal = st.columns(5)
         for idx, (nombre, foto) in enumerate(sorted(autores_diario.items())):
-        with st.container(border=True):
+            with st.container(border=True):
                 st.markdown(f"""
                     <img src="{foto}" style="
                         width: 100%;
