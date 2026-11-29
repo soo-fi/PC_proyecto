@@ -116,7 +116,7 @@ with col_corpus:
             #st.image("assets/foto_sanchez.png", use_container_width=True)  # <--- FOTO DE SÁNCHEZ
         #with c_info_s:
             #st.metric(label="Roberto Sánchez", value="49,641%", delta="Votos-Segunda vuelta")
-with c_info_s:
+with col_sanchez:
     st.markdown("""
         <div style="
             background-color: #2E7D32; 
