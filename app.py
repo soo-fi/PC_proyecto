@@ -539,7 +539,7 @@ with tab_metodologia:
     col_met1, col_met2 = st.columns(2)
     with col_met1:
         st.subheader("Flujo de procesamiento (Python)")
-        st.markdown(""
+        st.markdown("""
         <divclass="interpretacion-box" style="text-align: justify;">
             <ul>
                 <li><b>Corpus:</b> Artículos de opinión extraídos de Perú21  y La República.
@@ -548,7 +548,7 @@ with tab_metodologia:
                 <li><b>Visualización:</b> Nubes de palabras, gráficos de proporción y cartografía electoral.
             </ul>
         </div>
-        "", unsafe_allow_html=True)
+        """, unsafe_allow_html=True)
     with col_met2:
         st.subheader("Conclusiones principales")
         st.markdown(""
