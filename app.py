@@ -71,9 +71,9 @@ st.markdown("""
         padding: 1rem 1.2rem;
         border-radius: 6px;
         margin-top: 1.5rem;
-        margin-bottom: 1.5rem;
+        margin-bottom: 0.95rem;
         color: #1E293B;
-        font-size: 1.5rem;
+        font-size: 1.0rem;
     }
     div[class*="st-key-col_card_"] [data-testid="stImage"] img {
         height: 120px !important;
