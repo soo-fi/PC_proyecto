@@ -33,8 +33,8 @@ st.markdown("""
     .st-key-card_sanchez [data-testid="stMetricValue"] {
         color: white !important;
     }
-    .st-key-card_corpus {
-        background-color: #EFECE6;
+    .st-key-card_corpus { 
+        background-color: white;
         border: 1.5px solid #B5AFA2;
         border-radius: 12px;
     }
