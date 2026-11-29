@@ -70,7 +70,7 @@ st.markdown("""
         border-left: 4px solid #334155;
         padding: 1rem 1.2rem;
         border-radius: 6px;
-        margin-top: 0.8rem;
+        margin-top: 1.0rem;
         margin-bottom: 1.5rem;
         color: #1E293B;
         font-size: 1.0rem;
