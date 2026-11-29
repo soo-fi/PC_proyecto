@@ -551,7 +551,7 @@ with tab_metodologia:
         """, unsafe_allow_html=True)
     with col_met2:
         st.subheader("Conclusiones principales")
-        st.markdown(""
+        st.markdown("""
         <divclass="interpretacion-box" style="text-align: justify;">
             <ul>
                 <li>Se observa que las columnas de opinión de los dos diarios analizados meustran de manera diferente a cada candidato.
@@ -559,4 +559,4 @@ with tab_metodologia:
                 <li>A través de las columnas de opinión se identificó que ni Perú21 ni La República actúan neutralmente, sino que sutilmente, en caso de La República, va moldenado el voto de los ciudadanos, o explícitamente llama a votar por un candidato, en el caso de Perú21.
             </ul>
         </div>
-        "", unsafe_allow_html=True)
+        """, unsafe_allow_html=True)
