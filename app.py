@@ -21,13 +21,14 @@ st.markdown("""
         background-color: #FFE8D6;
         border: 1.5px solid #F77F00;
         border-radius: 12px;
+    }
     .st-key-card_sanchez {
         background-color: #2E7D32;
         border-radius: 12px;
     }
     .st-key-card_sanchez [data-testid="stMetricLabel"],
     .st-key-card_sanchez [data-testid="stMetricValue"] {
-    color: white !important;
+        color: white !important;
     }
     </style>
 """, unsafe_allow_html=True)
