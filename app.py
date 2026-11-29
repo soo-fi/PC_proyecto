@@ -247,13 +247,13 @@ with tab_contexto:
         st.markdown(f"**Columnistas de {diario_galeria} ({len(autores_diario)}):**")
                   
         # Mostrar fotos en cuadrícula de 5 columnas
-        cols_gal = st.columns(5)
+        cols_gal = st.columns(7)
         for idx, (nombre, foto) in enumerate(sorted(autores_diario.items())):
             with st.container(border=True):
                 st.markdown(f"""
                     <img src="{foto}" style="
-                        width: 100%;
-                        height: 180px;
+                        width: 120%;
+                        height: 100px;
                         object-fit: cover;
                         object-position: top center;
                         border-radius: 8px;
