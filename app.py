@@ -33,6 +33,11 @@ st.markdown("""
     .st-key-card_sanchez [data-testid="stMetricValue"] {
         color: white !important;
     }
+    .st-key-card_corpus {
+        background-color: #EFECE6;
+        border: 1.5px solid #B5AFA2;
+        border-radius: 12px;
+    }
     </style>
 """, unsafe_allow_html=True)
 
@@ -116,7 +121,7 @@ with col_keiko:
 
 # --- BLOQUE CENTRAL: RESUMEN DE ARTÍCULOS Y ORACIONES ---
 with col_corpus:
-    with st.container(border=True):
+    with st.container(border=True, key="card_corpus"):
         c_art, c_ora = st.columns(2)
         with c_art:
             st.metric(
