@@ -536,8 +536,6 @@ with tab_mapa:
 # -----------------------------------------------------------------------------
 with tab_metodologia:
     st.header("Metodología de trabajo y síntesis")
-    st.markdown("""
-    <divstyle="text-align: center;">
     col_met1, col_met2 = st.columns(2)
     with col_met1:
         st.subheader("Flujo de procesamiento (Python)")
