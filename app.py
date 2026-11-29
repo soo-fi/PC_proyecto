@@ -70,6 +70,16 @@ st.markdown("""
         color: #1E293B;
         font-size: 0.95rem;
     }
+    .st-key-card_peru21 {
+        background-color: #E3F2FD;
+        border: 1.5px solid #005596;
+        border-radius: 12px;
+    }
+    .st-key-card_larepublica {
+        background-color: #FFEBEE;
+        border: 1.5px solid #C8102E;
+        border-radius: 12px;
+    }
     </style>
 """, unsafe_allow_html=True)
 
@@ -166,7 +176,7 @@ with tab_contexto:
     col_d1, col_d2 = st.columns(2)
 
     with col_d1:
-        with st.container(border=True):
+        with st.container(border=True, key="card_peru21"):
             # Fila superior: 3 subcolumnas para centrar el logo
             _, col_logo1, _ = st.columns([1, 2, 1])
             with col_logo1:
@@ -194,7 +204,7 @@ with tab_contexto:
 
     # --- TARJETA DIARIO 2: LA REPÚBLICA ---
     with col_d2:
-        with st.container(border=True):
+        with st.container(border=True, key="card_larepublica"):
             # Fila superior: 3 subcolumnas para centrar el logo
             _, col_logo2, _ = st.columns([0.5, 3, 0.5])
             with col_logo2:
