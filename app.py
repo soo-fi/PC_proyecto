@@ -195,7 +195,7 @@ with tab_contexto:
                 )
             with col_dueno1_info:
                 st.markdown("**Grupo Propietario:**")
-                st.write("Media Chirimoya S.A.C.")
+                st.write("Media Chirimoya S.A.C. - Propiedad de la periodista Cecilia Valenzuela y su esposo, Alfredo Torres")
             
             st.markdown(""" 
             * **Línea editorial:** Perú21 mantiene un enfoque conservador y marcadamente opositor frente a figuras y movimientos políticos de izquierda en el Perú. Tras el cambio de directorio, ha señalado que busca dirigirse a un público lector de "élites" informadas.
@@ -226,7 +226,7 @@ with tab_contexto:
                 st.write("Grupo La República Publicaciones - Propiedad de la familia Mohme Seminario")
             
             st.markdown("""
-            * **Línea editorial:** La República mantiene una linea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
+            * **Línea editorial:** La República mantiene una línea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
             * **Historia política:** Fundado en 1981 por Gustavo Mohme Llona, La República nació poco después de la transición democrática en el Perú (1980). Desde entonces, ha mantenido una postura crítica frente a los gobiernos de turno y partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta la fecha es crítico del fujimorismo.
             """)
             
