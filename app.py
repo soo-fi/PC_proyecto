@@ -210,7 +210,7 @@ with tab_contexto:
             
             st.markdown(""" 
             * **Línea editorial:** enfoque conservador y opositor frente a la izquierda política peruana. Tras el cambio de directorio, ha señalado que busca dirigirse a un público lector de "élites" informadas.
-            * **Historia política:** fundado en el 2002 por Bernardo Boca Rey, Perú21 fue parte del grupo El Comercio hasta su venta en el año 2023 a Media Chirimoya S.A.C., empresa vinculada a su directora, Cecilia Valenzuela. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos de los presidentes posteriores.
+            * **Historia política:** fundado en el 2002 por Bernardo Boca Rey, Perú21 fue parte del grupo El Comercio hasta su venta en 2023 a Media Chirimoya S.A.C. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos posteriores.
             """)
             
             st.link_button("🌐 Visitar sitio web de Perú21", "https://peru21.pe/quienes-somos/", use_container_width=True)
