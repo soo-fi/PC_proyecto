@@ -382,7 +382,8 @@ with tab_nubes:
                         "**Foco editorial:** En Perú21 se observa una marcada asimetría en la atención mediática. "
                         "**Roberto Sánchez** domina el centro del debate con más del doble de menciones que "
                         "**Keiko Fujimori**, lo que refleja una agenda de opinión enfocada prioritariamente en el "
-                        "el candidato de Juntos por el Perú."
+                        "el candidato de Juntos Por el Perú. Junto a ello, predominan menciones relativas al gobierno,
+                        el debate presidencial, las elecciones y personajes políticos."
                     )
     
             # --- TARJETA 2: LA REPÚBLICA ---
@@ -403,8 +404,9 @@ with tab_nubes:
     
                     st.info(
                         "**Foco editorial:** De modo similar a Perú21, en La República " 
-                        "**Roberto Sánchez** concentra más del doble de menciones que su contrincante **Keiko Fujimori**," 
-                        "siendo el foco de la atención editorial previo a la segunda vuelta." 
+                        "**Roberto Sánchez** concentra más del doble de menciones que su contrincante **Keiko Fujimori** ," 
+                        "siendo el foco de la atención editorial previo a la segunda vuelta. Asimismo, se observan términos
+                        vinculados a la segunda vuelta electoral, al gobierno y figuras políticas asociadas a los candidatos." 
                     )               
                 
         
