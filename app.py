@@ -227,7 +227,7 @@ with tab_contexto:
             
             st.markdown("""
             * **Línea editorial:** La República mantiene una linea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
-            * **Historia política:** Fundado en la década de los 80, La República ha mantenido desde sus inicios una postura de oposición frente a los partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta el día de hoy como crítico del fujimorismo.
+            * **Historia política:** Fundado en 1981 por Gustavo Mohme Llona, La República nació poco después de la transición democrática en el Perú (1980). Desde entonces, ha mantenido una postura crítica frente a los gobiernos de turno y partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta la fecha es crítico del fujimorismo.
             """)
             
             st.link_button("🌐 Visitar sitio web de La República", "https://larepublica.pe/politicas-y-estandares#estructura-empresarial-y-fundacion", use_container_width=True)
