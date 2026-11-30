@@ -198,8 +198,8 @@ with tab_contexto:
                 st.write("Media Chirimoya S.A.C.")
             
             st.markdown(""" 
-            * **Línea Editorial:** Perú21 mantiene una línea editorial de corte conservador y marcadamente opositor frente a figuras y movimientos políticos de izquierda en el Perú. Desde su adquisión en 2023 por Media Chirimoya S.A.C., el medio ha señalado que busca dirigirse a un público lector de liderazgo o "élites" informadas.
-            * **Historia Política:** Fundado en el 2002 por Bernardo Boca Rey, el diario fue parte del grupo El Comercio hasta su venta en el año 2023 a Media Chirimoya S.A.C., empresa vinculada a su directora, Cecilia Valenzuela. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos de los presidentes posteriores.
+            * **Línea editorial:** Perú21 mantiene un enfoque conservador y marcadamente opositor frente a figuras y movimientos políticos de izquierda en el Perú. Tras el cambio de directorio, ha señalado que busca dirigirse a un público lector de "élites" informadas.
+            * **Historia política:** Fundado en el 2002 por Bernardo Boca Rey, el diario fue parte del grupo El Comercio hasta su venta en el año 2023 a Media Chirimoya S.A.C., empresa vinculada a su directora, Cecilia Valenzuela. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos de los presidentes posteriores.
             """)
             
             st.link_button("🌐 Visitar sitio web de Perú21", "https://peru21.pe/quienes-somos/", use_container_width=True)
@@ -226,8 +226,8 @@ with tab_contexto:
                 st.write("Grupo La República Publicaciones - Propiedad de la familia Mohme Seminario")
             
             st.markdown("""
-            * **Línea Editorial:** La República mantiene una linea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
-            * **Historia Política:** Fundado en la década de los 80, La República ha mantenido desde sus inicios una postura de oposición frente a los partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta el día de hoy como crítico del fujimorismo.
+            * **Línea editorial:** La República mantiene una linea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
+            * **Historia política:** Fundado en la década de los 80, La República ha mantenido desde sus inicios una postura de oposición frente a los partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta el día de hoy como crítico del fujimorismo.
             """)
             
             st.link_button("🌐 Visitar sitio web de La República", "https://larepublica.pe/politicas-y-estandares#estructura-empresarial-y-fundacion", use_container_width=True)
