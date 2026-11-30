@@ -369,7 +369,7 @@ with tab_nubes:
                     st.markdown("#### 🔷 Perú21")
                     st.image(
                         "assets/nube_peru21.png",
-                        caption="Nube léxica general — Columnas de Perú21 (2026)",
+                        caption="Columnas de Perú21 (2026)",
                         use_container_width=True
                     )
     
@@ -382,8 +382,8 @@ with tab_nubes:
                         "**Foco editorial:** En Perú21 se observa una marcada asimetría en la atención mediática. "
                         "**Roberto Sánchez** domina el centro del debate con más del doble de menciones que "
                         "**Keiko Fujimori**, lo que refleja una agenda de opinión enfocada prioritariamente en el "
-                        "el candidato de Juntos Por el Perú. Junto a ello, predominan menciones relativas al gobierno,
-                        el debate presidencial, las elecciones y personajes políticos."
+                        "el candidato de Juntos Por el Perú. Junto a ello, predominan menciones relativas al gobierno, "
+                        "el debate presidencial, las elecciones y personajes políticos."
                     )
     
             # --- TARJETA 2: LA REPÚBLICA ---
@@ -392,7 +392,7 @@ with tab_nubes:
                     st.markdown("#### ♦️ La República")
                     st.image(
                         "assets/nube_larepublica.png",
-                        caption="Nube léxica general — Columnas de La República (2026)",
+                        caption="Columnas de La República (2026)",
                         use_container_width=True
                     )
     
@@ -427,7 +427,7 @@ with tab_nubes:
             st.image("assets/nube_keiko_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 1
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
-                <b>Interpretación:</b> El gráfico muestra las palabras que más se repiten en los corpus de texto del diario Perú21. La palabra que más se repite es "Keiko", seguido de Sánchez, quien era su contriacnte en la segunda vuelta presidencial 2026. Seguido a esto, encontramos "Castillo" que lo usan para recordar las pasadas elecciones presidenciales del 2022 en donde Keiko Fujimori y Pedro Castillo se enfrentaron. la palabra "reinvidica" podemos relacionarlo con que Keiko queire imitar un gobierno al de su padre, Alberto Fujimori, ex-presidente del Perú, acusado de violeaciones de derechosn humanos y corrupción. Por último, debido a su corte liberal económico, Perú21 pedía votar por la lideresa de Fuerza Popular, quien era un signo de estabilidad económica. 
+                <b>Interpretación:</b> El gráfico muestra las palabras más frecuentes en las oraciones que mencionan a Keiko Fujimori en Perú21. La palabra que más se repite es "Keiko", seguido de Sánchez, quien era su contrincante en la segunda vuelta presidencial 2026. Asimismo, otra término protagonista es "Castillo", a quien mencionan para recordar y comparar el panorama político del momento con las elecciones presidenciales de 2022, donde Keiko Fujimori y Pedro Castillo se enfrentaron. Las menciones a Keiko también van acompañadas de los términos "fujimorismo" y "Fujimori" en referencia a su padre. También se observa el uso de calificativos positivos como "chancona". Por último, en varias ocasiones Perú21 pidió explícitamente votar por la candidata, a quien asociaban con la estabilidad económica. 
                 </div>
             """, unsafe_allow_html=True)
 
