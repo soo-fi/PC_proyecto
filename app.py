@@ -355,7 +355,7 @@ with tab_nubes:
     
 # --- SUB-PESTAÑA 1: PANORAMA GENERAL DE AMBOS DIARIOS ---
     if vista_nubes == "🌐 Panorama general por diario":
-            st.markdown("#### Palabras más repetidas en los artículos de opinión por periódico")
+            st.markdown("### Palabras más repetidas en los artículos de opinión por periódico")
             st.caption(
                 "Las nubes de palabras muestran el universo léxico general de las columnas de opinión analizadas. "
                 "Esto permite identificar qué candidatura concentra mayor atención en la agenda de cada diario."
@@ -421,7 +421,7 @@ with tab_nubes:
 
         col1, col2 = st.columns(2)
         with col1:
-            st.markdown("####🔷 Perú21")
+            st.markdown("#### 🔷 Perú21")
             st.image("assets/nube_keiko_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 1
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -430,7 +430,7 @@ with tab_nubes:
             """, unsafe_allow_html=True)
 
         with col2:
-            st.markdown("####♦️ La República")
+            st.markdown("#### ♦️ La República")
             st.image("assets/nube_keiko_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 2
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -453,7 +453,7 @@ with tab_nubes:
 
         col1, col2 = st.columns(2)
         with col1:
-            st.markdown("####🔷 Perú21")
+            st.markdown("#### 🔷 Perú21")
             st.image("assets/nube_sanchez_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 3
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -462,7 +462,7 @@ with tab_nubes:
             """, unsafe_allow_html=True)
 
         with col2:
-            st.markdown("####♦️ La República")
+            st.markdown("#### ♦️ La República")
             st.image("assets/nube_sanchez_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 4
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
