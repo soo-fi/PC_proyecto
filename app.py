@@ -421,7 +421,7 @@ with tab_nubes:
 
         col1, col2 = st.columns(2)
         with col1:
-            st.subheader("Perú21 — Keiko Fujimori")
+            st.subheader("🔷 Perú21")
             st.image("assets/nube_keiko_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 1
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -430,7 +430,7 @@ with tab_nubes:
             """, unsafe_allow_html=True)
 
         with col2:
-            st.subheader("La República — Keiko Fujimori")
+            st.subheader("♦️ La República)
             st.image("assets/nube_keiko_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 2
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -453,7 +453,7 @@ with tab_nubes:
 
         col1, col2 = st.columns(2)
         with col1:
-            st.subheader("Perú21 — Roberto Sánchez")
+            st.subheader("###🔷 Perú21")
             st.image("assets/nube_sanchez_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 3
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
@@ -462,7 +462,7 @@ with tab_nubes:
             """, unsafe_allow_html=True)
 
         with col2:
-            st.subheader("La República — Roberto Sánchez")
+            st.subheader("###♦️ La República")
             st.image("assets/nube_sanchez_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 4
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
