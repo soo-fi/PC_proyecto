@@ -555,9 +555,9 @@ with tab_metodologia:
         st.markdown("""
             <ul>
                 <li><b>Corpus:</b> Artículos de opinión extraídos de Perú21  y La República.
-                <li><b>Depuración y Segmentación:</b> Limpieza de texto, eliminación de stopwords y extracción de oraciones por candidato.
-                <li><b>Modelado de Sentimientos:</b> Clasificación mediante <code>pysentimiento</code> (<code>POS</code>, <code>NEG</code>, <code>NEU</code>).
-                <li><b>Visualización:</b> Nubes de palabras, gráficos de proporción y cartografía electoral.
+                <li><b>Depuración y segmentación:</b> Limpieza de texto, eliminación de stopwords y extracción de oraciones por candidato.
+                <li><b>Modelado de sentimientos:</b> Clasificación mediante <code>pysentimiento</code> (<code>POS</code>, <code>NEG</code>, <code>NEU</code>).
+                <li><b>Visualización:</b> Nubes de palabras, gráficos de proporción y mapa electoral.
             </ul>
         </div>
         """, unsafe_allow_html=True)
@@ -565,9 +565,11 @@ with tab_metodologia:
         st.subheader("Conclusiones principales")
         st.markdown("""
             <ul>
-                <li>Se observa que las columnas de opinión de los dos diarios analizados meustran de manera diferente a cada candidato.
-                <li>A través de los gráficos de pastel podemos observar como son los sentimientos de las palabras cuando se refieren a Keiko Fujimori o Roberto Sánchez. En Perú21, se refieren de manera negativa hacia los dos, pero más a Sánchez. En La República se refieren de manera a los dos candidatos, pero hay un porcentaje pequeño de sentimientos positivos hacia Keiko, aunque el procentaje de sentimientos negativos y neutros son iguales, y con Sánchez no hay referencias positivas.
-                <li>A través de las columnas de opinión se identificó que ni Perú21 ni La República actúan neutralmente, sino que sutilmente, en caso de La República, va moldenado el voto de los ciudadanos, o explícitamente llama a votar por un candidato, en el caso de Perú21.
+                <li>Se observa que las columnas de opinión de los dos diarios analizados se refieren a cada candidato de modo diferenciado. Ambos candidatos recibieron críticas por parte de los diarios; sin embargo, Roberto Sánchez fue indiscutiblemente el foco de los cuestionamientos con más del doble de menciones que su rival Keiko Fujimori. 
+                <li>Las nubes de palabras nos permiten observar las asociaciones que cada diario establecía entre los candidatos y otras figuras de la política, lo que muestra la influencia del entorno y antecedentes del candidato para evaluar su postulación actual. Asimismo, se observa el uso de términos relacionados a la economía, gobierno y elecciones, cuestiones que fueron la principal preocupación del electorado peruano y analistas políticos en ese momento. 
+                <li>Las nubes de palabras también pusieron en evidencia el lenguaje y vocabulario que utiliza cada diario para dirigirse a sus lectores: por un lado, Perú21 permite el uso de un lenguaje más informal e incluso vulgar con el uso de insultos. Por otro lado, La República mantuvo un tono crítico pero guardando la formalidad.
+                <li>A través de los gráficos de pastel podemos observar la concentración de sentimientos negativos hacia Roberto Sánchez en ambos diarios, aunque con leves distancias: en Perú21 la diferencia de sentimientos negativos entre los candidatos es pequeña (cerca del 10%), mientras que en La República es más notoria (aldedor del 20%).
+                <li>Finalmente, el análisis realizado permitió identificar que tanto Perú21 como La República mantuvieron un sesgo político e ideológico en sus cuestionamientos hacia los candidatos, lo que se reflejó en sus artículos de opinión publicados previo a la segunda vuelta electoral. La mayor concentración de las críticas en Roberto Sánchez indicaría a una intención de los diarios de proteger sus intereses empresariales con Keiko Fujimori como apuesta económica más segura.
             </ul>
         </div>
         """, unsafe_allow_html=True)
