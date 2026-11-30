@@ -430,7 +430,7 @@ with tab_nubes:
             """, unsafe_allow_html=True)
 
         with col2:
-            st.subheader("♦️ La República)
+            st.subheader("♦️ La República")
             st.image("assets/nube_keiko_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 2
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
