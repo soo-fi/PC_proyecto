@@ -405,7 +405,7 @@ with tab_nubes:
                     st.info(
                         "**Foco editorial:** De modo similar a Perú21, en La República " 
                         "**Roberto Sánchez** concentra más del doble de menciones que su contrincante **Keiko Fujimori** ," 
-                        "siendo el foco de la atención editorial previo a la segunda vuelta. Asimismo, se observan términos
+                        "siendo el foco de la atención editorial previo a la segunda vuelta. Asimismo, se observan términos"
                         "vinculados a la segunda vuelta electoral, al gobierno y figuras políticas asociadas a los candidatos." 
                     )               
                 
