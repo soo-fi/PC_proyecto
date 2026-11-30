@@ -175,6 +175,17 @@ with tab_contexto:
     """)
 
     st.subheader("Perfil de los diarios analizados")
+    st.markdown(
+            """
+            <style>
+            .st-key-card_peru21, .st-key-card_larepublica {
+                padding: 25px 40px !important;
+            }
+            </style>
+            """,
+            unsafe_allow_html=True,
+        )
+    
     col_d1, col_d2 = st.columns(2)
 
     with col_d1:
