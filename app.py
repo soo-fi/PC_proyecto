@@ -343,9 +343,9 @@ with tab_nubes:
     vista_nubes = st.radio(
         label="Selecciona el nivel de análisis:",
         options=[
-            "Panorama general por diario",
-            "Keiko Fujimori",
-            "Roberto Sánchez"
+            "🌐 Panorama general por diario",
+            "🟠 Keiko Fujimori",
+            "🟢 Roberto Sánchez"
         ],
         horizontal=True,
         key="selector_vista_nubes"
@@ -441,7 +441,7 @@ with tab_nubes:
         pass
 
     # 3. VENTANAS: ROBERTO SÁNCHEZ
-    elif vista_nubes == "🔴 Roberto Sánchez":
+    elif vista_nubes == "🟢 Roberto Sánchez":
         # Pega aquí (con 8 espacios de sangría) el código que ya tienes para las nubes de Sánchez
         # Encabezado visual de Roberto Sánchez
         head_s1, head_s2 = st.columns([1, 7])
