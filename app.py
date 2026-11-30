@@ -343,9 +343,9 @@ with tab_nubes:
     vista_nubes = st.radio(
         label="Selecciona el nivel de análisis:",
         options=[
-            "🌐 Panorama general por diario",
-            "🟠 Keiko Fujimori",
-            "🔴 Roberto Sánchez"
+            "Panorama general por diario",
+            "Keiko Fujimori",
+            "Roberto Sánchez"
         ],
         horizontal=True,
         key="selector_vista_nubes"
@@ -366,7 +366,7 @@ with tab_nubes:
             # --- TARJETA 1: PERÚ21 ---
             with col_p21:
                 with st.container(border=True):
-                    st.markdown("#### 📰 Perú21")
+                    st.markdown("#### 🔷 Perú21")
                     st.image(
                         "assets/nube_peru21.png",
                         caption="Nube léxica general — Columnas de Perú21 (2026)",
@@ -388,7 +388,7 @@ with tab_nubes:
             # --- TARJETA 2: LA REPÚBLICA ---
             with col_lr:
                 with st.container(border=True):
-                    st.markdown("#### 📰 La República")
+                    st.markdown("#### ♦️ La República")
                     st.image(
                         "assets/nube_larepublica.png",
                         caption="Nube léxica general — Columnas de La República (2026)",
