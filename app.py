@@ -404,8 +404,8 @@ with tab_nubes:
     
                     st.info(
                         "**Foco editorial:** De modo similar a Perú21, en La República " 
-                        "**Roberto Sánchez** concentra más del doble de menciones que su contrincante **Keiko Fujimori** ," 
-                        "siendo el foco de la atención editorial previo a la segunda vuelta. Asimismo, se observan términos"
+                        "**Roberto Sánchez** concentra más del doble de menciones que su contrincante **Keiko Fujimori**, " 
+                        "siendo el foco de la atención editorial previo a la segunda vuelta. Asimismo, se observan términos "
                         "vinculados a la segunda vuelta electoral, al gobierno y figuras políticas asociadas a los candidatos." 
                     )               
                 
@@ -416,7 +416,7 @@ with tab_nubes:
         # Encabezado visual de Keiko Fujimori
         head_k1, head_k2 = st.columns([1, 7])
         with head_k1:
-            st.image("assets/foto_keiko.png", width=150)  # <--- AQUÍ INGRESAS LA FOTO DE KEIKO
+            st.image("assets/foto_keiko.png", width=150)  # FOTO DE KEIKO
         with head_k2:
             st.subheader("Candidata: Keiko Fujimori")
             st.caption("Comparativa de términos más frecuentes asociados a su candidatura en la prensa escrita.")
@@ -424,19 +424,19 @@ with tab_nubes:
         col1, col2 = st.columns(2)
         with col1:
             st.markdown("#### 🔷 Perú21")
-            st.image("assets/nube_keiko_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 1
+            st.image("assets/nube_keiko_peru21.png", use_container_width=True)  # INGRESAR GRÁFICO 1
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
-                <b>Interpretación:</b> El gráfico muestra las palabras más frecuentes en las oraciones que mencionan a Keiko Fujimori en Perú21. La palabra que más se repite es "Keiko", seguido de Sánchez, quien era su contrincante en la segunda vuelta presidencial 2026. Asimismo, otra término protagonista es "Castillo", a quien mencionan para recordar y comparar el panorama político del momento con las elecciones presidenciales de 2022, donde Keiko Fujimori y Pedro Castillo se enfrentaron. Las menciones a Keiko también van acompañadas de los términos "fujimorismo" y "Fujimori" en referencia a su padre. También se observa el uso de calificativos positivos como "chancona". Por último, en varias ocasiones Perú21 pidió explícitamente votar por la candidata, a quien asociaban con la estabilidad económica. 
+                <b>Interpretación:</b> El gráfico muestra las palabras más frecuentes en las oraciones que mencionan a Keiko Fujimori en los artículos de opinión de Perú21. La palabra que más se repite es "Keiko", seguido de Sánchez, quien era su contrincante en la segunda vuelta presidencial 2026. Asimismo, otra término protagonista es "Castillo", a quien mencionan para recordar y comparar el panorama político del momento con las elecciones presidenciales de 2022, donde Keiko Fujimori y Pedro Castillo se enfrentaron. Las menciones a Keiko también van acompañadas de los términos relativos a las elecciones y al debate presidencial. Otras palabras a resaltar son "chancona", "poderosa","deber", "patriótico", "solucionar" y "mejor", pues en varias ocasiones Perú21 pidió explícitamente votar por la candidata. Además, se observa el uso de términos peyorativos como "acartonada" e insultos. 
                 </div>
             """, unsafe_allow_html=True)
 
         with col2:
             st.markdown("#### ♦️ La República")
-            st.image("assets/nube_keiko_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 2
+            st.image("assets/nube_keiko_larepublica.png", use_container_width=True)  # INGRESAR GRÁFICO 2
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
-                <b>Interpretación:</b> El gráfico podemos observar las palabras que mas se repiten las columnas de opinión analizadas. Vemos como se repite el nombre "Keiko", acompañado de "Sánchez" quien es fue su contricante en la segunda vuelta de las elecciones presidenciales. Otra palabra repetida es "padre", esta palabra se relaciona con el hecho de que Keiko Fujimori es la hija del ex-presidente Alberto Fujimori, cuestionado por violaciones a derechos humanos y corrupción. La palabra "congreso" se puede relacionar con los cuestionamientos hacia las bancadas del Congreso de Fuerza Popular desde el año 2016, acusadas de obtruccionismo hacia los gobiernos de turno. 
+                <b>Interpretación:</b> En el gráfico podemos observar las palabras más repetidas en las oraciones que mencionan a Keiko Fujimori en los artículos de opinión de La República. Se observa la natural predominancia del nombre "Keiko", acompañado de "Sánchez", ya que se los suele comparar como finalistas para la presidencia. Otra palabra repetida es "padre", relacionando al ex-presidente del Perú con su hija que se encontraba postulando al mismo cargo, cuestionado por violaciones a derechos humanos y corrupción. La economía también fue un aspecto protagonisto, así como términos relativos a la campaña presidencial, el debate y las elecciones. La palabra "congreso" se vincula a los cuestionamientos de obstruccionismo político de Fuerza Popular en el congreso desde el año 2016. 
                 </div>
             """, unsafe_allow_html=True)
 
@@ -448,7 +448,7 @@ with tab_nubes:
         # Encabezado visual de Roberto Sánchez
         head_s1, head_s2 = st.columns([1, 7])
         with head_s1:
-            st.image("assets/foto_sanchez.png", width=150)  # <--- AQUÍ INGRESAS LA FOTO DE SÁNCHEZ
+            st.image("assets/foto_sanchez.png", width=150)  # FOTO DE SÁNCHEZ
         with head_s2:
             st.subheader("Candidato: Roberto Sánchez")
             st.caption("Comparativa de términos más frecuentes asociados a su candidatura en la prensa escrita.")
@@ -456,7 +456,7 @@ with tab_nubes:
         col1, col2 = st.columns(2)
         with col1:
             st.markdown("#### 🔷 Perú21")
-            st.image("assets/nube_sanchez_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 3
+            st.image("assets/nube_sanchez_peru21.png", use_container_width=True)  # GRÁFICO 3
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
                 <b>Interpretación:</b> El gráfico muestra las palabras que mas se repiten en el corpus de texto que se obtuvo de las columnas de opinión de Perú21. Acompañando a Sánchez se observa la palabra "castillo" y "antauro". Durante la campaña presidencial de Sánchez intentó reinvidicar la figura del ex-presidente Pedro Castillo a través del sobrero chotano. Así mismo, el ex-militar estuvo estrechamente vinculado a Roberto Sánchez, esto aún cuando Humala es cuestionado por algunas declaraciones sobre derechos humanos, mujeres y derechos LGTBQ+. Por últmo, se encuentra la palabra "francke" el ciual hace referencia al ex-ministro de economía del gobierno de Pedro Castillo. Francke también estuvo vinculado a la campaña de Juntos por el Perú, actuando como representante de las propuestas económicas del partido.
@@ -465,7 +465,7 @@ with tab_nubes:
 
         with col2:
             st.markdown("#### ♦️ La República")
-            st.image("assets/nube_sanchez_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 4
+            st.image("assets/nube_sanchez_larepublica.png", use_container_width=True)  # GRÁFICO 4
             st.markdown("""
                 <div class="interpretacion-box" style="text-align: justify;">
                 <b>Interpretación:</b> En el gráfico podemos observar las palabras que se mas se repiten a partir de las oraciones que mencionan a ROberto Sánchez en las columnas de opinión de La República. La palbra más repetida es la palabra "Sánchez", seguido de "castillo", palabra que podemos relaionarlo conn el candidato de Juntos por el Perú debido a que durante su campaña electoral, Sánchez intentó reinvidicar la figura del ex-presidente Pedro Castillo (destituido por un intento de golpe de estado fallido) a travé del sombrero, el mismo que usaba Castillo en su campaña presidencial del 2021. Otra palabra que se repite es "antauro", esto por la pólemica conexión entre el candidatos Roberto Sánchez con el ex-militar Antauro Humala, hermano de Ollanta Humala, conocido por liderar el famoso Andahuaylazo. La pólemica surge debido a declaraciones cuestionadas por parte de Humala. Al final de la carrera electoral, Sánchez trató de deslindarse de Antauro, sin embargo, esto le costó las elecciones debido a la peligrosidad que el ex-militar representa.  
@@ -482,7 +482,7 @@ with tab_pastel:
     f1_col1, f1_col2 = st.columns(2)
     with f1_col1:
         st.markdown("**Sentimientos hacia Keiko Fujimori (Perú21)**")
-        st.image("assets/pastel_keiko_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 5
+        st.image("assets/pastel_keiko_peru21.png", use_container_width=True)  # GRÁFICO 5
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
             <b>Interpretación:</b> El analizador de sentimientos arrojó, sobre las oraciones en donde se menciona a Keiko Fujimori de la columnas de opinión, un total de 63.9% de sentimientos negativos hacia la lideresa de Fuerza Popular. Los sentimientos positivos solo suben al 2.8%, mientars que, los sentimientos neutro obtienen un porcentaje de 33.3%. Viendo los resultados podemos identifcar que en las oraciones en donde se menciona a Fujimori se habla de manera o se refieren de manera negativa hacia ella, lo negativo predomina en las columnas de opinión.   .
@@ -491,7 +491,7 @@ with tab_pastel:
 
     with f1_col2:
         st.markdown("**Sentimientos hacia Roberto Sánchez (Perú21)**")
-        st.image("assets/pastel_sanchez_peru21.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 6
+        st.image("assets/pastel_sanchez_peru21.png", use_container_width=True)  # GRÁFICO 6
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
             <b>Interpretación:</b> En el gráfico se puede observar que el líder de Juntos por el Perú obtuvo un 73.3% de sentimientos negativos, la diferencia con el porcentaje que obtuvo Keiko es de 9.4%, en donde Sánchez obtiene mas sentimientos negativos a través de las columnas de opinión de este diario. Sin embargo, obtiene una diferencia sobre Keiko de 2.8% en sentimientos positivos. Por último, el porcentaje neutro en el líder de Juntos por el perú cambia, obteniendo así un prcentaje de 21.1%, a diferencia de Keiko que obtuvo un 33.3%.
@@ -504,7 +504,7 @@ with tab_pastel:
     f2_col1, f2_col2 = st.columns(2)
     with f2_col1:
         st.markdown("**Sentimientos hacia Keiko Fujimori (La República)**")
-        st.image("assets/pastel_keiko_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 7
+        st.image("assets/pastel_keiko_larepublica.png", use_container_width=True)  # GRÁFICO 7
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
             <b>Interpretación:</b> El gráfico muestra que en las oraciones en donde se mencionan Keiko Fujimori en La República hay una tendencia de referirse a ella de modo neutral y negativo, los cuales muestra un porcentaje de 46.7%. Por otro lado, los sentimientos identificados solo se muestran en un 6.7%, más que el porcentaje en Perú21 (2.8%). Los resultados de este análisis pueden resultar un poco confuso sobre todo por el historial antifujimorista que posee La República. Una respuesta a estos resultados podría ser que después del historial de Pedro Castillo en el gobierno, Keiko Fujimori se presente como una estabiolidad económica y social, luego de las vacancias constantes desde el 2020, que inició con Martín Vizcarra.
@@ -513,7 +513,7 @@ with tab_pastel:
 
     with f2_col2:
         st.markdown("**Sentimientos hacia Roberto Sánchez (La República)**")
-        st.image("assets/pastel_sanchez_larepublica.png", use_container_width=True)  # <--- AQUÍ INGRESAS TU GRÁFICO 8
+        st.image("assets/pastel_sanchez_larepublica.png", use_container_width=True)  # GRÁFICO 8
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
             <b>Interpretación:</b> Este gráfico se muestra diferente ante los demás debido a que no se identificó algún sentimiento positivo en las oraciones en donde se menciona a Roberto Sanchez. Los sentimientos negativos alcanzan el 65.8%, mientras que los sentimientos neutrales alcanzan el 34.2%. Este gráfico tambien se puede mostrar un poco confuso, sin embargo, Sánchez en su campaña electoral representó inestabiidad económica y social por los antecedentes del gobierno de Pedro Castillo.
