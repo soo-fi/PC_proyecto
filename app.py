@@ -205,11 +205,11 @@ with tab_contexto:
                     caption="Directora general: Cecilia Valenzuela"
                 )
             with col_dueno1_info:
-                st.markdown("**Grupo Propietario:**")
-                st.write("Media Chirimoya S.A.C. - Propiedad de la periodista Cecilia Valenzuela y su esposo, Alfredo Torres")
+                st.markdown("**Grupo propietario:**")
+                st.write("Media Chirimoya S.A.C. - Propiedad de la periodista Cecilia Valenzuela y su esposo Alfredo Torres")
             
             st.markdown(""" 
-            * **Línea editorial:** Perú21 mantiene un enfoque conservador y marcadamente opositor frente a figuras y movimientos políticos de izquierda en el Perú. Tras el cambio de directorio, ha señalado que busca dirigirse a un público lector de "élites" informadas.
+            * **Línea editorial:** enfoque conservador y opositor frente a la izquierda política peruana. Tras el cambio de directorio, ha señalado que busca dirigirse a un público lector de "élites" informadas.
             * **Historia política:** Fundado en el 2002 por Bernardo Boca Rey, el diario fue parte del grupo El Comercio hasta su venta en el año 2023 a Media Chirimoya S.A.C., empresa vinculada a su directora, Cecilia Valenzuela. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos de los presidentes posteriores.
             """)
             
@@ -233,11 +233,11 @@ with tab_contexto:
                     caption="Director General: Gustavo Mohme Seminario"
                 )
             with col_dueno2_info:
-                st.markdown("**Grupo Propietario:**")
+                st.markdown("**Grupo propietario:**")
                 st.write("Grupo La República Publicaciones - Propiedad de la familia Mohme Seminario")
             
             st.markdown("""
-            * **Línea editorial:** La República mantiene una línea editorial progresista, enfocado en la defensa de los derechos humanos, la democracia y la justicia social.
+            * **Línea editorial:**enfoque progresista. Se identifica con la defensa de los derechos humanos, la democracia y la justicia social.
             * **Historia política:** Fundado en 1981 por Gustavo Mohme Llona, La República nació poco después de la transición democrática en el Perú (1980). Desde entonces, ha mantenido una postura crítica frente a los gobiernos de turno y partidos conervadores. Actuó como opositor al gobierno de Fujimori (padre) y hasta la fecha es crítico del fujimorismo.
             """)
             
