@@ -168,7 +168,7 @@ tab_contexto, tab_nubes, tab_pastel, tab_mapa, tab_metodologia = st.tabs([
 # PESTAÑA 1: CONTEXTO, PERFIL DE DIARIOS (LOGOS + DUEÑOS) Y BASE DE DATOS
 # -----------------------------------------------------------------------------
 with tab_contexto:
-    st.header("Presentación de la investigación")
+    st.header("**Presentación de la investigación**")
     st.write("""
     Esta investigación analiza cómo dos de los principales diarios de circulación nacional en el Perú construyeron 
     la narrativa pública en torno a **Keiko Fujimori** y **Roberto Sánchez** durante la segunda vuelta presidencial de 2026.
@@ -246,7 +246,7 @@ with tab_contexto:
 # =========================================================================
 # BLOQUE A: EXPLORACIÓN VISUAL POR DIARIO (GALERÍA DE COLUMNISTAS)
 # =========================================================================
-    st.subheader("📰 Galería de columnistas por diario")
+    st.subheader("🖼️ Galería de columnistas por diario")
     diario_galeria = st.selectbox(
         "Selecciona un diario para ver a sus columnistas:",
         ["Perú21", "La República"],
