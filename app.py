@@ -198,8 +198,8 @@ with tab_contexto:
                 st.write("Media Chirimoya S.A.C.")
             
             st.markdown(""" 
-            * **Línea Editorial:** Perú21 se identifica a sí misma como un diario comprometida con la defensa de la democracia, del libre mercado, la libertad y los derechos civiles. Luego de pasar a manos de Cecilia Valenzuela, señalan que su informacion va dirigida especialmente a la "élites" entendidas, por ejemplo, los sectores de liderazgo.
-            * **Historia Política:** Fundado en el 2002 por Bernardo Boca Rey, el diario fue parte del grupo El Comercio hasta su venta en el año 2023. Realizó un seguimiento a la transición democrática en el año 2000 y fue siguiendo los gobiernos de los presidentes desde aquel año.
+            * **Línea Editorial:** Perú21 mantiene una línea editorial de corte conservador y marcadamente opositor frente a figuras y movimientos políticos de izquierda en el Perú. Desde su adquisión en 2023 por Media Chirimoya S.A.C., el medio ha señalado que busca dirigirse a un público lector de liderazgo o "élites" informadas.
+            * **Historia Política:** Fundado en el 2002 por Bernardo Boca Rey, el diario fue parte del grupo El Comercio hasta su venta en el año 2023 a Media Chirimoya S.A.C., empresa vinculada a su directora, Cecilia Valenzuela. El diario realizó un seguimiento a la transición democrática en el año 2000 y continuó observando los gobiernos de los presidentes posteriores.
             """)
             
             st.link_button("🌐 Visitar sitio web de Perú21", "https://peru21.pe/quienes-somos/", use_container_width=True)
