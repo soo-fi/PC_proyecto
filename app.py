@@ -478,14 +478,14 @@ with tab_nubes:
 with tab_pastel:
     st.header("Tono editorial hacia cada candidato")
 
-    st.subheader("📰 Diario Perú21")
+    st.subheader("🔷 Perú21")
     f1_col1, f1_col2 = st.columns(2)
     with f1_col1:
         st.markdown("**Sentimientos hacia Keiko Fujimori (Perú21)**")
         st.image("assets/pastel_keiko_peru21.png", use_container_width=True)  # GRÁFICO 5
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
-            <b>Interpretación:</b> El analizador de sentimientos arrojó, sobre las oraciones en donde se menciona a Keiko Fujimori de la columnas de opinión, un total de 63.9% de sentimientos negativos hacia la lideresa de Fuerza Popular. Los sentimientos positivos solo suben al 2.8%, mientars que, los sentimientos neutro obtienen un porcentaje de 33.3%. Viendo los resultados podemos identifcar que en las oraciones en donde se menciona a Fujimori se habla de manera o se refieren de manera negativa hacia ella, lo negativo predomina en las columnas de opinión.   .
+            <b>Interpretación:</b> El analizador de sentimientos arrojó que en las menciones a Keiko Fujimori en Perú21 predominan sentimientos negativos con un 63.9%. El segundo tono más usado fue el neutral, mientras que los sentimientos positivos solo suben al 2.8%. A partir de ello, podemos identificar que en los artículos de opinión analizados se utiliza un tono principalmente neutro o negativo hacia la candidata.
             </div>
         """, unsafe_allow_html=True)
 
@@ -494,20 +494,20 @@ with tab_pastel:
         st.image("assets/pastel_sanchez_peru21.png", use_container_width=True)  # GRÁFICO 6
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
-            <b>Interpretación:</b> En el gráfico se puede observar que el líder de Juntos por el Perú obtuvo un 73.3% de sentimientos negativos, la diferencia con el porcentaje que obtuvo Keiko es de 9.4%, en donde Sánchez obtiene mas sentimientos negativos a través de las columnas de opinión de este diario. Sin embargo, obtiene una diferencia sobre Keiko de 2.8% en sentimientos positivos. Por último, el porcentaje neutro en el líder de Juntos por el perú cambia, obteniendo así un prcentaje de 21.1%, a diferencia de Keiko que obtuvo un 33.3%.
+            <b>Interpretación:</b> En el gráfico se puede observar que en las menciones de Roberto Sánchez en Perú21 se usa un tono mayoritariamente negativo, con más del 70% de ocasiones. Esto supone una diferencia de 9.4% en relación al porcentaje negativo obtenido por Keiko, lo que deja ver una mayor crítica al candidato. Sin embargo, obtiene una diferencia sobre Keiko de 2.8% más de sentimientos positivos. Por último, el porcentaje neutro en Sánchez es algo mayor, llegando al 21.1%, a diferencia de Keiko que obtuvo un 33.3%.
             </div>
         """, unsafe_allow_html=True)
 
     st.divider()
 
-    st.subheader("📰 Diario La República")
+    st.subheader("♦️ La República")
     f2_col1, f2_col2 = st.columns(2)
     with f2_col1:
         st.markdown("**Sentimientos hacia Keiko Fujimori (La República)**")
         st.image("assets/pastel_keiko_larepublica.png", use_container_width=True)  # GRÁFICO 7
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
-            <b>Interpretación:</b> El gráfico muestra que en las oraciones en donde se mencionan Keiko Fujimori en La República hay una tendencia de referirse a ella de modo neutral y negativo, los cuales muestra un porcentaje de 46.7%. Por otro lado, los sentimientos identificados solo se muestran en un 6.7%, más que el porcentaje en Perú21 (2.8%). Los resultados de este análisis pueden resultar un poco confuso sobre todo por el historial antifujimorista que posee La República. Una respuesta a estos resultados podría ser que después del historial de Pedro Castillo en el gobierno, Keiko Fujimori se presente como una estabiolidad económica y social, luego de las vacancias constantes desde el 2020, que inició con Martín Vizcarra.
+            <b>Interpretación:</b> El gráfico muestra que en las oraciones en donde se mencionan Keiko Fujimori en La República hay una marcada tendencia de referirse a ella de modo neutral y negativo, los cuales representan un porcentaje de 46.7% cada uno. Por otro lado, los sentimientos identificados como positivos solo se muestran en un 6.7%, más que el porcentaje en Perú21 (2.8%). Los resultados de este análisis pueden explicarse por el historial antifujimorista de La República. 
             </div>
         """, unsafe_allow_html=True)
 
@@ -516,7 +516,7 @@ with tab_pastel:
         st.image("assets/pastel_sanchez_larepublica.png", use_container_width=True)  # GRÁFICO 8
         st.markdown("""
             <div class="interpretacion-box" style="text-align: justify;">
-            <b>Interpretación:</b> Este gráfico se muestra diferente ante los demás debido a que no se identificó algún sentimiento positivo en las oraciones en donde se menciona a Roberto Sanchez. Los sentimientos negativos alcanzan el 65.8%, mientras que los sentimientos neutrales alcanzan el 34.2%. Este gráfico tambien se puede mostrar un poco confuso, sin embargo, Sánchez en su campaña electoral representó inestabiidad económica y social por los antecedentes del gobierno de Pedro Castillo.
+            <b>Interpretación:</b> Este gráfico se muestra diferente ante los demás debido a que no se identificó algún sentimiento positivo en las oraciones en donde se menciona a Roberto Sánchez en La República. Los sentimientos negativos alcanzan el 65.8%, mientras que los sentimientos neutrales alcanzan el 34.2%. Este gráfico también muestra que los sentimientos negativos se concentraron en mayor medida en Roberto Sánchez, con más del 60%, que en Keiko Fujimori (46.7%) en este diario.
             </div>
         """, unsafe_allow_html=True)
 
